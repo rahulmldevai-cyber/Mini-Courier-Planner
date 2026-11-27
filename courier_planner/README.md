@@ -6,7 +6,7 @@ A Python-based courier planning system that selects high-priority parcels within
 
 **Course:** Design & Analysis of Algorithms  
 **University:** K.R. Mangalam University, Gurugram  
-**Faculty:** Dr. Shweta Agarwal
+**Faculty:** Ruchika Bhakhar
 
 ## 👥 Team Members
 
